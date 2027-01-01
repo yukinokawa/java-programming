@@ -19,6 +19,7 @@ public class Submarine extends DotCom{
                     System.out.println("You sunk " + this.getName() + " : ( ");
                 } else
                     result = "hit";
+                this.notifyObservers(); // 수정: 맞았을 때 남은 칸과 손상률이 출력되도록 추가
             }
         }
         else {

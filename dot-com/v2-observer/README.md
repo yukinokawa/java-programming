@@ -7,7 +7,7 @@
 `dot-com/v2-observer` 폴더에서 실행합니다.
 
 ```bash
-javac -d out src/dotcomgame/*.java src/dotcomobservers/*.java
+javac -encoding UTF-8 -d out src/dotcomgame/*.java src/dotcomobservers/*.java
 java -cp out dotcomgame.DotComBustLauncher
 ```
 
@@ -25,7 +25,14 @@ java -cp out dotcomgame.DotComBustLauncher
 | `HeavyDotCom` | 손상률 계산에 쓸 처음 칸 수를 두 배로 저장 |
 | `DotComBust` | DotCom마다 observer 두 개를 등록 |
 
-`Submarine`은 게임에서 제외했습니다.
+## 수정 사항
+
+실습 때는 `Submarine`을 주석 처리해 게임에서 제외했습니다. 이를 고쳐 v1처럼 DotCom 4개가 모두 나오게 했습니다. 코드에는 `// 수정:` 주석으로 표시했습니다.
+
+| 위치 | 수정 전 | 수정 후 | 이유 |
+|:---|:---|:---|:---|
+| `DotComBust.setUpGame` | `Submarine` 관련 코드가 주석 처리됨 | 주석을 풀고 observer 두 개를 등록 | v1에 있던 `Submarine`이 게임에서 빠져 있었음 |
+| `Submarine.checkYourself` | `notifyObservers()` 호출 없음 | 맞았을 때 `notifyObservers()` 호출 | `DotCom`의 메서드를 override하면서 호출이 빠져, 맞아도 남은 칸과 손상률이 출력되지 않았음 |
 
 ## 동작 과정
 
@@ -41,20 +48,20 @@ java -cp out dotcomgame.DotComBustLauncher
 DotCom의 위치가 무작위라서 실행할 때마다 결과가 다릅니다. 중간 출력은 생략했습니다.
 
 ```text
-Surviving cells in Go2.com: c0 c2 c0 c1 c2
-Damage rate of Go2.com : 16.67%
-hit Go2.com
-Surviving cells in Go2.com: c0 c2 c0 c2
-Damage rate of Go2.com : 33.33%
-hit Go2.com
-Surviving cells in eToys.com: b4 c4 e4
+Surviving cells in eToys.com: c0 e0 f0
 Damage rate of eToys.com : 25.00%
 hit eToys.com
+Surviving cells in Dolphin.com: e1 f1
+Damage rate of Dolphin.com : 33.33%
+hit Dolphin.com
+Surviving cells in Dolphin.com: e1
+Damage rate of Dolphin.com : 66.67%
+hit Dolphin.com
 ...
-You sunk Pets.com : (
-Surviving cells in Pets.com:
-Damage rate of Pets.com : 100.00%
-kill Pets.com
+You sunk eToys.com : (
+Surviving cells in eToys.com:
+Damage rate of eToys.com : 100.00%
+kill eToys.com
 All Dot Coms are dead!
-Took you long enough. 339 guesses.
+Took you long enough. 127 guesses.
 ```

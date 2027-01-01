@@ -16,21 +16,24 @@ public class DotComBust {
         two.setName("eToys.com");
         HeavyDotCom three = new HeavyDotCom();
         three.setName("Go2.com");
-        //Submarine four = new Submarine();
-        //four.setName("Dolphin.com");
+        // 수정: 주석 처리했던 Submarine을 게임에 다시 추가
+        Submarine four = new Submarine();
+        four.setName("Dolphin.com");
 
         one.attach(new SurvivingCells(one));
         two.attach(new SurvivingCells(two));
         three.attach(new SurvivingCells(three));
+        four.attach(new SurvivingCells(four)); // 수정: Submarine에도 observer 등록
 
         one.attach(new DamageRate(one));
         two.attach(new DamageRate(two));
         three.attach(new DamageRate(three));
+        four.attach(new DamageRate(four)); // 수정: Submarine에도 observer 등록
 
         dotComsList.add(one);
         dotComsList.add(two);
         dotComsList.add(three);
-        //dotComsList.add(four);
+        dotComsList.add(four);
 
         ArrayList<String> newLocation;
         newLocation = helper.placeDotCom(one.size());
@@ -39,8 +42,8 @@ public class DotComBust {
         two.setLocationCells(newLocation);
         newLocation = helper.placeDotCom(three.size());
         three.setLocationCells(newLocation);
-        //newLocation = helper.placeDotCom(four.size());
-        //four.setLocationCells(newLocation);
+        newLocation = helper.placeDotCom(four.size());
+        four.setLocationCells(newLocation);
     }
 
     public void startPlaying(){
