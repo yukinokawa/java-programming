@@ -6,6 +6,7 @@
 |:---|:---|:---|
 | [Guess Game](./guess-game) | 두 player가 서로의 숫자를 맞히는 게임. class와 encapsulation을 익힘 | 2025년 9월 |
 | [Linked List](./linked-list) | key와 value를 저장하는 singly linked list. node 연결과 추가, 삭제를 실습 | 2025년 9월 |
+| [Array List](./array-list) | 문자열을 저장하는 array list. 배열 확장과 원소 추가, 삭제를 실습 | 2025년 9월 |
 
 ## 실행 방법
 
