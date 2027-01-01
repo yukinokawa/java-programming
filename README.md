@@ -8,6 +8,7 @@
 | [Linked List](./linked-list) | key와 value를 저장하는 singly linked list. node 연결과 추가, 삭제를 실습 | 2025년 9월 |
 | [Array List](./array-list) | 문자열을 저장하는 array list. 배열 확장과 원소 추가, 삭제를 실습 | 2025년 9월 |
 | [Dot Com](./dot-com) | 7×7 칸에 숨은 DotCom을 찾아 없애는 게임. inheritance와 Observer pattern을 구현 | 2025년 10월~11월 |
+| [Array List Exception](./array-list-exception) | `ArrayList`를 상속해 직접 만든 exception을 던지는 array list. checked exception 정의와 처리를 실습 | 2025년 11월 |
 
 ## 실행 방법
 
