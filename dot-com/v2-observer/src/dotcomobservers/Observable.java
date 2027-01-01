@@ -9,7 +9,7 @@ abstract public class Observable {
         observers.add(o);
     }
 
-    public void dettach(Observer o){
+    public void detach(Observer o){ // 수정: 메서드 이름 오타 수정(dettach)
         observers.remove(o);
     }
 

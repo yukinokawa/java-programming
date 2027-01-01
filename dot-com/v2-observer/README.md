@@ -33,6 +33,7 @@ java -cp out dotcomgame.DotComBustLauncher
 |:---|:---|:---|:---|
 | `DotComBust.setUpGame` | `Submarine` 관련 코드가 주석 처리됨 | 주석을 풀고 observer 두 개를 등록 | v1에 있던 `Submarine`이 게임에서 빠져 있었음 |
 | `Submarine.checkYourself` | `notifyObservers()` 호출 없음 | 맞았을 때 `notifyObservers()` 호출 | `DotCom`의 메서드를 override하면서 호출이 빠져, 맞아도 남은 칸과 손상률이 출력되지 않았음 |
+| `Observable.detach` | `dettach` | `detach` | 메서드 이름 오타 |
 
 ## 동작 과정
 
