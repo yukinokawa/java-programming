@@ -26,8 +26,9 @@ public class SimpleChatServer {
 
 	private void echoMessages(Socket sock) {
         new Thread(() -> {
+            PrintWriter writer = null;
             try {
-                PrintWriter writer = new PrintWriter(sock.getOutputStream());
+                writer = new PrintWriter(sock.getOutputStream());
                 BufferedReader reader = new BufferedReader(new InputStreamReader(sock.getInputStream()));
 
                 synchronized (writers){
@@ -43,11 +44,11 @@ public class SimpleChatServer {
                         }
                     }
                 }
-
+            } catch (Exception e) {
+            } finally { // 수정: 연결이 강제로 끊겨도 목록에서 삭제
                 synchronized (writers) {
                     writers.remove(writer);
                 }
-            } catch (Exception e) {
             }
         }).start();
 	}

@@ -39,18 +39,20 @@ java -cp out SimpleNetworkingTest.SimpleNetworkingTest
 2. 각 thread는 client에게 메시지를 보낼 `PrintWriter`를 `writers` 목록에 추가합니다.
 3. 메시지를 입력하고 `Send`나 Enter를 누르면 client가 이름을 붙여 server로 보냅니다.
 4. server는 받은 메시지를 `writers`에 있는 모든 client에게 보냅니다. 보낸 사람도 server를 거쳐 자기 메시지를 받습니다.
-5. client는 별도 thread에서 메시지를 기다리다가, 도착하면 채팅 창에 추가합니다.
+5. client는 별도 thread에서 메시지를 기다리다가, 도착하면 `SwingUtilities.invokeLater`로 event dispatch thread에서 채팅 창에 추가합니다.
 
 여러 thread가 `writers`를 함께 사용하므로 추가, 삭제, 전달을 모두 `synchronized (writers)` 안에서 실행합니다. 한 메시지를 모두에게 보낸 뒤 다음 메시지를 보내기 때문에 모든 창에 같은 순서로 표시됩니다.
 
 ## 수정 사항
 
-실습 때 작성한 `SimpleChatGUI`의 수신 thread에서 두 곳을 고쳤습니다. 코드에는 `// 수정:` 주석으로 표시했습니다.
+실습 때 작성한 코드에서 네 곳을 고쳤습니다. 코드에는 `// 수정:` 주석으로 표시했습니다.
 
 | 위치 | 수정 전 | 수정 후 | 이유 |
 |:---|:---|:---|:---|
-| `readLine()` 다음 줄 | 확인하지 않음 | `if (in_msg == null) break;` | server가 연결을 닫으면 `readLine()`이 계속 `null`을 반환해 채팅 창에 `null`이 끝없이 쌓였음 |
-| `catch` 안 | 비어 있음 | `break;` | 연결이 강제로 끊기면 exception이 계속 발생해 반복이 끝나지 않았음 |
+| `SimpleChatGUI`의 `readLine()` 다음 줄 | 확인하지 않음 | `if (in_msg == null) break;` | server가 연결을 닫으면 `readLine()`이 계속 `null`을 반환해 채팅 창에 `null`이 끝없이 쌓였음 |
+| `SimpleChatGUI`의 수신 반복문 `catch` 안 | 비어 있음 | `break;` | 연결이 강제로 끊기면 exception이 계속 발생해 반복이 끝나지 않았음 |
+| `SimpleChatGUI`의 메시지 추가 | 수신 thread에서 `incoming.append` 호출 | `SwingUtilities.invokeLater`로 호출 | Swing 화면은 event dispatch thread에서 바꿔야 함 |
+| `SimpleChatServer.echoMessages` | `try` 안에서 `writers.remove` 호출 | `finally`에서 호출 | client의 연결이 강제로 끊기면 exception이 발생해, 끊긴 client가 `writers`에 계속 남았음 |
 
 ## 실행 화면
 
