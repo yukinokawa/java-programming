@@ -25,9 +25,10 @@ public class SimpleChatGUI {
             while(true){
                 try {
                     String in_msg = reader.readLine();
+                    if (in_msg == null) break; // 수정: 연결이 끊기면 수신 종료
                     incoming.append(in_msg + "\n");
                 } catch (Exception e) {
-
+                    break; // 수정: 수신 중 오류가 나면 수신 종료
                 }
             }
         }).start();

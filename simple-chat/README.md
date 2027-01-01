@@ -43,6 +43,15 @@ java -cp out SimpleNetworkingTest.SimpleNetworkingTest
 
 여러 thread가 `writers`를 함께 사용하므로 추가, 삭제, 전달을 모두 `synchronized (writers)` 안에서 실행합니다. 한 메시지를 모두에게 보낸 뒤 다음 메시지를 보내기 때문에 모든 창에 같은 순서로 표시됩니다.
 
+## 수정 사항
+
+실습 때 작성한 `SimpleChatGUI`의 수신 thread에서 두 곳을 고쳤습니다. 코드에는 `// 수정:` 주석으로 표시했습니다.
+
+| 위치 | 수정 전 | 수정 후 | 이유 |
+|:---|:---|:---|:---|
+| `readLine()` 다음 줄 | 확인하지 않음 | `if (in_msg == null) break;` | server가 연결을 닫으면 `readLine()`이 계속 `null`을 반환해 채팅 창에 `null`이 끝없이 쌓였음 |
+| `catch` 안 | 비어 있음 | `break;` | 연결이 강제로 끊기면 exception이 계속 발생해 반복이 끝나지 않았음 |
+
 ## 실행 화면
 
 | `TalkerA` | `TalkerB` | `TalkerC` |
