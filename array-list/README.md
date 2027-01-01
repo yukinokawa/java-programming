@@ -7,7 +7,7 @@
 `array-list` 폴더에서 실행합니다.
 
 ```bash
-javac -d out src/*.java
+javac -encoding UTF-8 -d out src/*.java
 java -cp out StringArrayListTest
 ```
 
@@ -35,7 +35,16 @@ java -cp out StringArrayListTest
 - 배열은 8칸으로 시작하고, 가득 찬 상태에서 원소를 추가하면 2배 크기의 새 배열로 옮깁니다.
 - 원소를 옮길 때는 `System.arraycopy`를 사용합니다.
 - index가 범위를 벗어나면 `insert`, `remove`, `set`은 `false`를, `get`은 `null`을 반환합니다.
-- `null`을 저장한 뒤 `indexOf`나 `contains`를 호출하면 `NullPointerException`이 발생할 수 있습니다.
+- `null`도 저장하고 검색할 수 있습니다.
+
+## 수정 사항
+
+실습 때 작성한 코드에서 두 곳을 고쳤습니다. 코드에는 `// 수정:` 주석으로 표시했습니다.
+
+| 위치 | 수정 전 | 수정 후 | 이유 |
+|:---|:---|:---|:---|
+| `size` field | `int size = 0;` | `private int size = 0;` | 같은 package의 다른 class가 원소 개수를 바꿀 수 있었음 |
+| `indexOf` | `data[i].equals(val)` | `Objects.equals(data[i], val)` | `null`을 저장한 뒤 검색하면 `NullPointerException`이 발생할 수 있었음 |
 
 ## 실행 결과
 

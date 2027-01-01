@@ -1,7 +1,9 @@
+import java.util.Objects;
+
 public class StringArrayList {
 
     private String[] data = new String[8];
-    int size = 0;
+    private int size = 0; // 수정: 외부에서 값을 바꾸지 못하도록 private 추가
 
     private void capacity(int min){
         if(min > data.length){
@@ -64,7 +66,7 @@ public class StringArrayList {
 
     public int indexOf(String val){
         for(int i = 0; i < size; i++){
-            if(data[i].equals(val))
+            if(Objects.equals(data[i], val)) // 수정: null을 저장해도 NullPointerException이 발생하지 않도록 변경
                 return i;
         }
         return -1;
