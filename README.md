@@ -1,8 +1,8 @@
 # Java Programming
 
-객체지향프로그래밍 수업(2025년 가을)에서 한 Java 실습 8개를 모았습니다. 2027년 1월에 일부 실습의 오류를 고치고, 수정한 내용을 각 README에 적었습니다.
+객체지향프로그래밍 Java 실습 
+2027년 1월에 일부 오류를 수정하고, 수정한 내용을 각 README에 적었습니다.
 
-## 대표 실습
 
 - **[Rotating Java v2](./rotating-java/v2-replay-fix)**: 재생 중에 버튼을 누르면 thread가 읽고 있는 기록에 새 동작이 추가되어 재생이 멈췄습니다. 재생하는 동안 버튼을 비활성화해 해결했습니다.
 - **[Simple Chat](./simple-chat)**: server가 client마다 thread를 만들고, 공유하는 전송 목록을 `synchronized`로 보호합니다. 연결이 강제로 끊긴 client가 목록에 남는 오류도 고쳤습니다.
