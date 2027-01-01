@@ -1,6 +1,6 @@
 # Linked List
 
-`int` key와 `double` value를 저장하는 singly linked list를 직접 구현한 콘솔 프로그램입니다. Node를 참조로 연결하고, 추가와 삭제 때 연결을 바꾸는 방법을 익혔습니다.
+`int` key와 `double` value를 저장하는 singly linked list를 직접 구현한 콘솔 프로그램입니다. Node를 참조로 연결하고, 추가와 삭제 때 연결을 바꾸는 방법을 학습했습니다.
 
 ## 실행 방법
 
