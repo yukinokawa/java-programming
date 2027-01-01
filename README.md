@@ -10,9 +10,9 @@
 |:---:|:---:|
 | <img src="./rotating-java/v1-basic/images/ccw.png" width="320" alt="이미지를 반시계 방향으로 회전한 Rotating Java 창"> | <img src="./simple-chat/images/talker-a.png" width="320" alt="세 사람의 메시지가 표시된 Simple Chat 창"> |
 
-## 전체 실습
+## 실습 내역
 
-| 실습 | 내용 | 핵심 개념 | 시기 |
+| 주제 | 내용 | 핵심 개념 | 시기 |
 |:---|:---|:---|:---|
 | [Guess Game](./guess-game) | 두 player가 서로의 숫자를 맞히는 게임 | class, encapsulation | 2025년 9월 |
 | [Linked List](./linked-list) | key와 value를 저장하는 singly linked list | node, 참조 연결 | 2025년 9월 |
