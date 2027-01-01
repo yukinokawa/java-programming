@@ -45,6 +45,7 @@ public class PolylineEditor {
 
         closeButton.addActionListener((e) -> {
             if(currentPline == null) return;
+            if(currentPline.getNumPts() < 3) return;
 
             currentPline.setClosed();
             drawPanel.repaint();
