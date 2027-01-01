@@ -1,10 +1,10 @@
 # Java Programming
 
-2025년 가을 객체지향프로그래밍 수업에서 작성한 Java 코드입니다.
+객체지향프로그래밍 Java
 
-| 프로젝트 | 내용 | 작성 시기 |
+| 프로젝트 | 내용 | 날짜 |
 |:---|:---|:---|
-| [Guess Game](./guess-game) | 두 player가 서로의 숫자를 맞히는 게임. class와 encapsulation을 익힌 입문 과제 | 2025년 9월 |
+| [Guess Game](./guess-game) | 두 player가 서로의 숫자를 맞히는 게임. class와 encapsulation을 익힌 입문 실습 | 2025년 9월 |
 
 ## 실행 방법
 
