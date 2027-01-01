@@ -1,0 +1,16 @@
+# Java Practice
+
+2025년 가을 객체지향프로그래밍 수업에서 작성한 Java 코드입니다.
+
+| 프로젝트 | 내용 | 작성 시기 |
+|:---|:---|:---|
+| [Guess Game](./guess-game) | 두 player가 서로의 숫자를 맞히는 게임. class와 encapsulation을 익힌 입문 과제 | 2025년 9월 |
+
+## 실행 방법
+
+JDK 21을 기준으로 작성했습니다. 프로젝트별 실행 명령은 각 폴더의 README에 있습니다.
+
+```bash
+git clone https://github.com/yukinokawa/java-practice.git
+cd java-practice
+```
