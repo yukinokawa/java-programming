@@ -1,6 +1,6 @@
 # Guess Game
 
-두 player가 0~9 중 숫자를 하나씩 정하고, 상대의 숫자를 맞힐 때까지 번갈아 추측하는 콘솔 게임입니다. Class를 나누고 객체끼리 메서드를 호출하는 방법을 익혔습니다.
+두 player가 0~9 중 숫자를 하나씩 정하고, 상대의 숫자를 맞힐 때까지 번갈아 추측하는 콘솔 게임입니다. Class를 나누고 객체끼리 메서드를 호출하는 방법을 익혔습니다. Head First Java의 Guessing Game 예제를 바탕으로, 두 player가 서로의 숫자를 맞히도록 확장했습니다.
 
 ## 실행 방법
 
@@ -19,7 +19,7 @@ java -cp out prac2.GameLauncher
 | `GuessGame` | 한쪽이 맞힐 때까지 라운드를 반복하고 결과 출력 |
 | `Player` | 이름과 숫자를 저장하고, 숫자 정하기와 추측, 정답 확인을 담당 |
 
-`Player`의 field는 모두 `private`이고, 이름과 추측한 숫자는 getter와 setter로만 다룹니다. 정한 숫자 `myPick`에는 getter가 없습니다. 상대가 맞혔는지는 `askToGuess`가 `true` 또는 `false`로만 알려 줍니다.
+`Player`의 field는 모두 `private`입니다. 이름은 getter와 setter로 다루고, 추측한 숫자는 `guess()`가 정하며 getter로만 읽습니다. 정한 숫자 `myPick`에는 getter가 없습니다. 상대가 맞혔는지는 `askToGuess`가 `true` 또는 `false`로만 알려 줍니다.
 
 ## 실행 예시
 

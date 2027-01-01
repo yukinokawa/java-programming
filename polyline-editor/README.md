@@ -39,6 +39,14 @@ java -cp out PolylineEditor
 3. 드래그하면 `mouseDragged`가 선택한 점의 좌표를 바꾸고 `repaint()`를 호출합니다. 마우스를 놓으면 선택이 풀립니다.
 4. `Closed`를 누르면 현재 도형의 listener를 해제하고 새 `Polyline`을 등록합니다. 그래서 마우스 event는 항상 지금 그리는 도형에만 전달됩니다.
 
+## 수정 사항
+
+실습 때 작성한 코드에서 한 곳을 고쳤습니다.
+
+| 위치 | 수정 전 | 수정 후 |
+|:---|:---|:---|
+| `PolylineEditor`의 `Closed` 버튼 | 점이 3개 미만이어도 현재 도형이 끝나고 새 도형이 시작됨 | 점이 3개 이상일 때만 도형을 완성 |
+
 ## 실행 화면
 
 <img src="./images/result.png" width="500" alt="별, 삼각형, 사각형을 그린 Polyline Editor 창">

@@ -18,7 +18,7 @@ java -cp out dotcomgame.DotComBustLauncher
 | 대상 | 변경 내용 |
 |:---|:---|
 | `Observable` | observer 목록을 관리하고 모두에게 알리는 abstract class. 새로 추가 |
-| `Observer` | `update()`를 정의한 interface. 새로 추가 |
+| `Observer` | `update()`를 선언한 interface. 새로 추가 |
 | `SurvivingCells` | 남은 칸을 출력하는 observer. 새로 추가 |
 | `DamageRate` | 손상률을 출력하는 observer. 새로 추가 |
 | `DotCom` | `Observable`을 상속하고, 맞으면 `notifyObservers()` 호출 |

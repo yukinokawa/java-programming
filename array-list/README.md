@@ -16,7 +16,7 @@ java -cp out StringArrayListTest
 | Class | 역할 |
 |:---|:---|
 | `StringArrayList` | 배열과 원소 개수를 관리하고, 추가와 삭제, 조회, 수정, 검색, 출력을 담당 |
-| `StringArrayListTest` | 각 메서드를 차례로 호출하고 결과를 출력해 확인 |
+| `StringArrayListTest` | `size()`를 제외한 메서드를 차례로 호출하고 결과를 출력해 확인 |
 
 ## 메서드
 
@@ -36,6 +36,7 @@ java -cp out StringArrayListTest
 - 원소를 옮길 때는 `System.arraycopy`를 사용합니다.
 - index가 범위를 벗어나면 `insert`, `remove`, `set`은 `false`를, `get`은 `null`을 반환합니다.
 - `null`도 저장하고 검색할 수 있습니다.
+- `get`은 저장된 값이 `null`일 때와 index가 범위를 벗어났을 때 모두 `null`을 반환하므로 둘을 구분할 수 없습니다.
 
 ## 수정 사항
 
