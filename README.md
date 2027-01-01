@@ -11,6 +11,7 @@
 | [Array List Exception](./array-list-exception) | `ArrayList`를 상속해 직접 만든 exception을 던지는 array list. checked exception 정의와 처리를 실습 | 2025년 11월 |
 | [Rotating Java](./rotating-java) | 버튼으로 이미지를 회전하고 확대, 축소하는 Swing 프로그램. event 처리와 `Graphics2D` 변환을 실습 | 2025년 11월 (v2: 2027년 1월) |
 | [Polyline Editor](./polyline-editor) | 마우스로 점을 찍어 선과 다각형을 그리는 Swing 프로그램. mouse event 처리와 lambda를 실습 | 2025년 12월 |
+| [Simple Chat](./simple-chat) | 여러 client가 server를 거쳐 대화하는 Swing 채팅 프로그램. socket 통신과 thread, `synchronized`를 실습 | 2025년 12월 |
 
 ## 실행 방법
 
