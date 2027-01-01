@@ -9,7 +9,7 @@
 | [Array List](./array-list) | 문자열을 저장하는 array list. 배열 확장과 원소 추가, 삭제를 실습 | 2025년 9월 |
 | [Dot Com](./dot-com) | 7×7 칸에 숨은 DotCom을 찾아 없애는 게임. inheritance와 Observer pattern을 구현 | 2025년 10월~11월 |
 | [Array List Exception](./array-list-exception) | `ArrayList`를 상속해 직접 만든 exception을 던지는 array list. checked exception 정의와 처리를 실습 | 2025년 11월 |
-| [Rotating Java](./rotating-java) | 버튼으로 이미지를 회전하고 확대, 축소하는 Swing 프로그램. event 처리와 `Graphics2D` 변환을 실습 | 2025년 11월 |
+| [Rotating Java](./rotating-java) | 버튼으로 이미지를 회전하고 확대, 축소하는 Swing 프로그램. event 처리와 `Graphics2D` 변환을 실습 | 2025년 11월 (v2: 2027년 1월) |
 
 ## 실행 방법
 
