@@ -1,4 +1,4 @@
-# Java Practice
+# Java Programming
 
 2025년 가을 객체지향프로그래밍 수업에서 작성한 Java 코드입니다.
 
@@ -11,6 +11,6 @@
 JDK 21을 기준으로 작성했습니다. 프로젝트별 실행 명령은 각 폴더의 README에 있습니다.
 
 ```bash
-git clone https://github.com/yukinokawa/java-practice.git
-cd java-practice
+git clone https://github.com/yukinokawa/java-programming.git
+cd java-programming
 ```
